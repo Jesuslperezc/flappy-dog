@@ -1,0 +1,15 @@
+# Compilados
+out/
+*.class
+
+# Datos generados al jugar (se recrean automaticamente)
+scores.dat
+scores.dat.tmp
+
+# Temporales de compilacion
+.sources.txt
+sources.txt
+
+# Sistema
+.DS_Store
+Thumbs.db
