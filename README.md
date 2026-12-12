@@ -1,5 +1,9 @@
 # Flappy Dog
 
+
+DESARROLLADO POR JESUS PEREZ Y ROSAVIRGINIA LUJAN
+
+
 Juego arcade en Java con interfaz gráfica, inspirado en Flappy Bird pero
 protagonizado por un perro que trota entre tuberías. El objetivo es sobrevivir
 el mayor tiempo posible: pasa entre las tuberías, esquiva el piso y recolecta
@@ -74,16 +78,6 @@ java -cp out flappydog.FlappyDogApp
 > Importante: usar `-encoding UTF-8` para que los acentos del español se
 > compilen bien. Los scripts ya lo incluyen.
 
-## Repositorio Git
-
-El ZIP entregado ya incluye el repositorio Git inicializado, con su historial.
-Para publicarlo en GitHub o GitLab:
-
-```bash
-cd flappy-dog
-git remote add origin https://github.com/TU_USUARIO/flappy-dog.git
-git push -u origin main
-```
 
 `scores.dat` y `out/` están en `.gitignore` porque se generan al jugar o al
 compilar.
